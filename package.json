@@ -1,0 +1,9 @@
+{
+  "name": "actividad-03-product-filesystem",
+  "version": "1.0.0",
+  "description": "Actividad 03 - Product y FileSystem",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
